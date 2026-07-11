@@ -1,0 +1,67 @@
+{
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\api\\_supabase.js": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "76f54c09964373be8e1bcd4449bd378a",
+    "semantic_hash": "76f54c09964373be8e1bcd4449bd378a"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\api\\history.js": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "3493cb4539b68aaae3aa8dfe81002cf9",
+    "semantic_hash": "3493cb4539b68aaae3aa8dfe81002cf9"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\api\\login.js": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "db73e553c56cefa6c3215802364434dd",
+    "semantic_hash": "db73e553c56cefa6c3215802364434dd"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\api\\register.js": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "4276edf4b221c6326fbd0f41f60d659b",
+    "semantic_hash": "4276edf4b221c6326fbd0f41f60d659b"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\package.json": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "c2e03860011c69812ca775f8ebbbfa1e",
+    "semantic_hash": "c2e03860011c69812ca775f8ebbbfa1e"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\server.js": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "70ac69b82f767bb66450dd18b775cc3d",
+    "semantic_hash": "70ac69b82f767bb66450dd18b775cc3d"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\supabase-schema.sql": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "f15e39491ba265c63e5e4b9f35fd45ab",
+    "semantic_hash": "f15e39491ba265c63e5e4b9f35fd45ab"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\vercel.json": {
+    "mtime": 1783778936.4300766,
+    "ast_hash": "1135f44e271a270221b21a1998e33003",
+    "semantic_hash": "1135f44e271a270221b21a1998e33003"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\README.md": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "bbed000f4aae7ddee5b8559ed6ddf5ef",
+    "semantic_hash": "bbed000f4aae7ddee5b8559ed6ddf5ef"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\public\\effect.html": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "9113dd581badf2e47e6b99d1c8dfda0f",
+    "semantic_hash": "9113dd581badf2e47e6b99d1c8dfda0f"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\public\\index.html": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "33856ea6422522d7f6d685d2b0335aaf",
+    "semantic_hash": "33856ea6422522d7f6d685d2b0335aaf"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\public\\login.html": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "d6c9f7e3f0689134828e42bfa92509c5",
+    "semantic_hash": "d6c9f7e3f0689134828e42bfa92509c5"
+  },
+  "C:\\Users\\Madhan\\Desktop\\sample\\Nexus\\public\\nexus-mobile-fixed.html": {
+    "mtime": 1783778936.4142709,
+    "ast_hash": "4af1ae4b1317c4967b0065c14eed2775",
+    "semantic_hash": "4af1ae4b1317c4967b0065c14eed2775"
+  }
+}
